@@ -1,44 +1,46 @@
 # Week 4 – PDF File Analysis
 
 ## 1. Objective
-The objective of this phase was to examine PDF documents identified during the authorised assessment and investigate whether their metadata or protection mechanisms revealed security weaknesses.
+The objective of this phase was to examine the three PDF documents recovered during the authorised assessment, investigate their encryption mechanisms, inspect their metadata and recover access to their contents.
 
 ## 2. Tools Used
 - ExifTool
 - qpdf
-- NetworkWalks password-cracking tool
+- NetworkWalks Hash calulator and Password Cracker
 
 ## 3. Analysis Activities
 
-### PDF Metadata Examination
-ExifTool was used to inspect document metadata, including:
+### 3.1 PDF Metadata Examination
+ExifTool was used to inspect the metadata of the recovered PDF documents, including:
 - Document author
 - Creator application
-- Subject and title
+- Document title and subject
 - Keywords
 - Additional embedded metadata
 
-The examination revealed information about the document-generation environment and internal file references.
+The examination revealed document-generation details and internal file references.
 
-### PDF Protection Assessment
-The PDF documents were examined to understand their encryption and access restrictions.
+### 3.2 PDF Encryption Assessment
+qpdf was used to inspect the encryption properties of the recovered PDF documents.
 
-qpdf was used to inspect PDF encryption properties and investigate document access.
+### 3.3 Hash Grabbing, Password Recovery and Decryption
+The NetworkWalks hash calculatot and password-cracking tool was used to get the pdf hashes and recover the password required to access the protected PDF documents.
 
-### Password Recovery Investigation
-The supplied password-cracking tool was used during the assessment to investigate the protection applied to the files.
+Following password recovery, qpdf was successfully used to decrypt the PDF files, producing accessible versions of the documents.
+
+This demonstrated how weak document passwords and inadequate protection mechanisms can expose sensitive files to unauthorised access.
 
 ## 4. Security Observations
-Document metadata may disclose internal usernames, software versions, document-generation details and operational information.
-
-Weak document passwords or inadequate protection mechanisms may also increase the risk of unauthorised access to sensitive documents.
+- PDF metadata disclosed internal document information.
+- Password protection on the recovered documents was successfully bypassed through password recovery.
+- The documents could subsequently be decrypted and their contents accessed.
 
 ## 5. Recommendations
-- Remove unnecessary metadata before publishing documents.
-- Apply strong, unique passwords to sensitive PDF files.
-- Use appropriate encryption mechanisms.
-- Restrict access to confidential documents.
-- Review document-generation and file-sharing processes.
+- Use strong, unique passwords for sensitive documents.
+- Apply appropriate encryption mechanisms.
+- Remove unnecessary metadata before sharing documents.
+- Restrict access to confidential files.
+- Regularly review document-storage and sharing practices.
 
 ## 6. Learning Outcome
-This exercise improved my practical understanding of digital document analysis, metadata examination, PDF encryption and password-security assessment.
+This exercise strengthened my practical understanding of PDF metadata analysis, encryption assessment, password recovery and document decryption.
