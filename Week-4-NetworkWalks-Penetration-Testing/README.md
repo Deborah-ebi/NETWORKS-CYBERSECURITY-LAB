@@ -34,10 +34,10 @@ The objective was to evaluate the target's security posture, identify potential 
 6. Penetration-testing report preparation
 
 ## Key Learning Outcomes
-This exercise strengthened my practical understanding of reconnaissance, attack-surface analysis, vulnerability assessment, evidence collection, risk evaluation and professional security reporting.
+This task strengthened my practical understanding of reconnaissance, attack-surface analysis, vulnerability assessment, evidence collection, risk evaluation and professional security reporting.
 
 ## Disclaimer
 This was an authorised educational project completed as part of the NetworkWalks Week 4 internship. It should not be interpreted as an independent commercial security engagement.
 
-Public evidence and technical details will be shared only where permitted by the project organisers.
+
 
