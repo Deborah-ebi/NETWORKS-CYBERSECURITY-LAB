@@ -54,6 +54,28 @@ Learning Outcomes
 * Documented network configuration and test results with supporting screenshots.
 
 
+## Week 4 – Black-Box Penetration Testing
+
+As part of my NetworkWalks cybersecurity internship, I completed an authorised educational black-box penetration-testing project involving a simulated hospital web environment.
+
+The assessment covered:
+
+- External reconnaissance and information gathering.
+- Network service enumeration.
+- Initial access investigation.
+- PDF metadata analysis and successful document decryption.
+- Sensitive-data exposure assessment.
+- Risk classification and remediation recommendations.
+- Professional penetration-testing report preparation.
+
+**Tools used:** Kali Linux, Nmap, WHOIS, WhatWeb, nslookup, WAFW00F, curl, ExifTool and qpdf.
+
+**Project documentation:** [View Week 4 – NetworkWalks Penetration Testing](./Week-4-NetworkWalks-Penetration-Testing/)
+
+Public documentation excludes confidential records and sensitive assessment artefacts.
+
+
+
   Disclaimer
 
 This repository documents educational networking and cybersecurity lab activities conducted in a controlled environment. All security testing should be performed only on systems you own or have explicit permission to assess.
